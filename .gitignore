@@ -1,0 +1,38 @@
+# Локальные инструкции и настройки
+AGENTS.md
+/examples/
+.agents/
+.codex/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Окружение Python и локальные переменные
+.venv/
+venv/
+.python-version
+.env
+.env.*
+!.env.example
+
+# Кэш и сборки
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Тесты и отчёты о покрытии
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+coverage.json
+*.log
